@@ -1,4 +1,8 @@
-# OSS Pakistan
+<p align="center">
+  <img src="https://raw.githubusercontent.com/osspakistan/.github/main/assets/logo/avatar.png" width="120" height="120" alt="OSS Pakistan logo: an eight-point star">
+</p>
+
+<h1 align="center">OSS Pakistan</h1>
 
 Pakistani open source developers and projects are scattered. OSS Pakistan is a discovery layer that puts them in one place.
 
